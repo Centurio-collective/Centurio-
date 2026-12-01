@@ -96,6 +96,14 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     .guide-grid{grid-template-columns:minmax(0,1fr); gap:40px;}
     .cover{max-width:260px;}
   }
+  /* PROMPT_111: the guide is one section, so the band sits between it and the footer, closed by the
+     same bottom step the guide block uses (112px, 80px on phones). */
+  .campaign-band{ padding-bottom:112px; }
+  @media (max-width:900px){ .campaign-band{ padding-bottom:80px; } }
+  .campaign-band img{ display:block; width:100%; height:auto; }
+  /* Anchored near the top, not centred: at 520px a near square group frame loses about 40 percent of
+     its height, and a centred crop cuts through the heads. */
+  @media (min-width:760px){ .campaign-band img{ max-height:520px; object-fit:cover; object-position:center 8%; } }
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -157,6 +165,11 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     </a>
   </div>
 </main>
+
+<!-- PROMPT_111: campaign group band, between two sections. -->
+<div class="campaign-band"><div class="wrap">
+  <img src="/images/campaign/guide.jpg" width="1122" height="1106" loading="lazy" decoding="async" alt="Three women in training clothes standing together in a studio">
+</div></div>
 
 <footer>
   <div class="wrap footer-row">

@@ -127,6 +127,15 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     .part{ margin-top:56px; }
     .ctas{ grid-template-columns:1fr; }
   }
+  /* PROMPT_111: the group band sits between two blocks of the reading column, on the same 72px
+     step the column already uses between blocks (56px on phones). */
+  .campaign-band{ margin-top:72px; }
+  .campaign-band .wrap{ max-width:none; padding:0; }
+  @media (max-width:760px){ .campaign-band{ margin-top:56px; } }
+  .campaign-band img{ display:block; width:100%; height:auto; }
+  /* Anchored near the top, not centred: at 520px a near square group frame loses about 40 percent of
+     its height, and a centred crop cuts through the heads. */
+  @media (min-width:760px){ .campaign-band img{ max-height:520px; object-fit:cover; object-position:center 8%; } }
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -205,6 +214,11 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       <p>None of that appears in a set of accounts. It appears in the people around you, in what you are like at home, and in the quiet certainty that there is a version of you somewhere that you are not currently being.</p>
       <p>I have spent a great deal of money becoming the person I am today. Some of it went on courses, coaches, programmes and books. The best money I have ever spent. Far more of it went on decisions I made while I was not in control of myself, and those were the expensive ones. I paid for this education the hard way, and not in course fees.</p>
     </div>
+
+    <!-- PROMPT_111: campaign group band, between two sections. -->
+    <div class="campaign-band"><div class="wrap">
+      <img src="/images/campaign/about.jpg" width="1122" height="1048" loading="lazy" decoding="async" alt="A woman and a man in black training clothes walking in profile across a studio, the woman glancing back">
+    </div></div>
 
     <div class="turn">
       <h2 class="display">I remember the day I had enough.</h2>

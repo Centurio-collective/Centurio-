@@ -274,6 +274,13 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   }
   @media (prefers-reduced-motion:reduce){ html{scroll-behavior:auto;} }
   header.site-header{ background:#0b0b0a; }
+  /* PROMPT_111: the group band between two sections. The next section is tight (no top padding),
+     so the band carries the page's 100px section step beneath it. */
+  .campaign-band{ padding-bottom:100px; }
+  .campaign-band img{ display:block; width:100%; height:auto; }
+  /* Anchored near the top, not centred: at 520px a near square group frame loses about 40 percent of
+     its height, and a centred crop cuts through the heads. */
+  @media (min-width:760px){ .campaign-band img{ max-height:520px; object-fit:cover; object-position:center 8%; } }
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -349,6 +356,11 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     </div>
   </div>
 </section>
+
+<!-- PROMPT_111: campaign group band, between two sections. -->
+<div class="campaign-band"><div class="wrap">
+  <img src="/images/campaign/partners.jpg" width="1122" height="1065" loading="lazy" decoding="async" alt="Two men in training clothes standing side by side in a studio">
+</div></div>
 
 <section id="receive" class="tight">
   <div class="wrap">

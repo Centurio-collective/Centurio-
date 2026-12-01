@@ -163,6 +163,16 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     .likert-option{ padding:14px; }
     .results-btn-row{ flex-direction:column; align-items:stretch; }
   }
+  /* PROMPT_111: the score portrait beside the intro. Image left at 40 percent, the intro beside
+     it, both vertically centred. Below 760px it stacks, image first. */
+  .intro-photo{ display:block; width:100%; max-width:420px; height:auto; margin:0 auto 32px; }
+  @media (min-width:760px){
+    .intro-pair{ display:grid; grid-template-columns:40% minmax(0,1fr); column-gap:48px; align-items:center; }
+    .intro-photo{ max-width:none; margin:0; }
+    .intro-pair .intro{ text-align:left; }
+    .intro-pair .intro .eyebrow, .intro-pair .cap-strip{ justify-content:flex-start; }
+    .intro-pair .intro p{ margin-left:0; margin-right:0; }
+  }
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -219,6 +229,9 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 
   <!-- SCREEN 1: INTRO -->
   <section class="screen active" id="screen-intro">
+    <!-- PROMPT_111: paired portrait beside the existing intro. -->
+    <div class="intro-pair">
+    <img class="intro-photo" src="/images/campaign/score.jpg" width="934" height="1402" loading="lazy" decoding="async" alt="A woman in black training clothes standing with her hands on her hips in a studio">
     <div class="intro">
       <div class="eyebrow"><span>FREE CHECK</span></div>
       <h1 class="display">What's your Mental Fitness Score?</h1>
@@ -233,6 +246,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       </div>
       <button class="btn" onclick="startQuiz()">Start the Check</button>
       <p class="meta-note">Free. Takes about 3 minutes. Your results are private.</p>
+    </div>
     </div>
   </section>
 

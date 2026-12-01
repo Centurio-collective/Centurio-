@@ -231,8 +231,19 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 
   /* PROMPT_87: two tables in the one bone surface, and the inert buttons. */
   .ft-block{ margin-top:80px; }
-  /* PROMPT_110: one campaign photograph above each plan's table. */
-  .ft-photo{ display:block; width:100%; max-width:380px; height:auto; margin:0 0 32px; border-radius:2px; }
+  /* PROMPT_111: each plan's campaign photograph sits beside its table. The plan name spans the
+     top; below it the image (28 to 30 percent) and the table, top aligned. RISE has the image on
+     the left, PRO on the right. Below 1024px it stacks: image, plan name, table. The table keeps
+     its own 760px breakpoint untouched. */
+  .ft-block{ display:grid; grid-template-columns:minmax(0,1fr); grid-template-areas:"photo" "head" "main"; }
+  .ft-block > .ft-photo{ grid-area:photo; display:block; width:100%; max-width:420px; height:auto; margin:0 0 32px; }
+  .ft-block > .ft-head{ grid-area:head; }
+  .ft-block > .ft-main{ grid-area:main; min-width:0; }
+  @media (min-width:1024px){
+    .ft-block{ grid-template-columns:29% minmax(0,1fr); grid-template-areas:"head head" "photo main"; column-gap:48px; align-items:start; }
+    .ft-block[data-tier="pro"]{ grid-template-columns:minmax(0,1fr) 29%; grid-template-areas:"head head" "main photo"; }
+    .ft-block > .ft-photo{ max-width:none; margin:30px 0 0; }
+  }
 
   /* PROMPT_101. The cap note sits under the PRO table in the price line's treatment. */
   .ft-note{ margin-top:14px; font-size:13px; color:#6a6f6b; }
@@ -388,68 +399,72 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     <!-- PROMPT_87: the two tiers, on the shipped index feature table component. Both buttons are
          inert until the page is cleared to launch; each then becomes a one line link. -->
     <div class="feature-table ft-block" id="plans" data-tier="rise">
-      <img class="ft-photo" src="/images/campaign/perf-rise.jpg" width="1122" height="1402" loading="lazy" decoding="async" alt="A woman in black training clothes standing with one hand on her hip in a studio">
+      <img class="ft-photo" src="/images/campaign/perf-rise.jpg" width="689" height="1033" loading="lazy" decoding="async" alt="A woman in black training clothes standing with one hand on her hip in a studio">
       <h2 class="ft-head" id="plan-rise">Centurio Performance RISE</h2>
-      <div class="ft-grid">
-        <div class="ft-th"></div><div class="ft-th">What it is</div><div class="ft-th ft-th-out">What it does for you</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">01</span><span class="ft-name">Your starting point</span></div>
-        <div class="ft-what">Bodyweight, measurements, progress photos, training history and a movement screen. The baseline everything after it is measured against.</div>
-        <div class="ft-out">You know exactly where you are standing.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Your training, either way</span></div>
-        <div class="ft-what">I write it for your body, your schedule, your equipment and your history, rebuilt every four weeks. Or you keep the training you already have, at your gym with your coach, and I work underneath it, tracking what you do and what it is actually giving you. Your call, and you can change your mind later.</div>
-        <div class="ft-out">You keep the gym and the coach you already have.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Your nutrition</span></div>
-        <div class="ft-what">Calories and macros calculated on your bodyweight and your goal, built around food you will eat. You log yesterday's totals each morning, which takes about twenty seconds.</div>
-        <div class="ft-out">You eat for the result you asked for.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">The weekly check in</span></div>
-        <div class="ft-what">Bodyweight, progress photos, measurements, your training log and how the week actually went. Sterling reads every one and it changes what happens next.</div>
-        <div class="ft-out">Nothing drifts for more than seven days.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Recovery, logged daily</span></div>
-        <div class="ft-what">Four questions and a number every morning, with your weight and how hungry you are. Under a minute. Scored against your own baseline, so the direction is the thing and a single number means nothing on its own. Sterling reads the whole week with your check in.</div>
-        <div class="ft-out">A bad week shows up in the numbers before you would think to mention it.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">Mental fitness support</span></div>
-        <div class="ft-what">The Assessment finds which of the six capacities is costing you most in the gym. That one gets trained alongside the lifting.</div>
-        <div class="ft-out">The part of you that decides gets trained too.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">Centurio Membership</span></div>
-        <div class="ft-what">The full library, included for as long as you train.</div>
-        <div class="ft-out">The whole library, from the day you join.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">Sterling, every month</span></div>
-        <div class="ft-what">Thirty minutes on video, starting with the call that sets your first four weeks. Then every month after that: what moved, what did not, and what the next block is.</div>
-        <div class="ft-out">Somebody is actually looking at your month.</div>
-      </div>
-      <div class="ft-foot"><a class="ft-btn" href="https://buy.stripe.com/28EdRa9Da8b9cuU4Uw1kA08" onclick="gtag('event','cta_click',{location:'perf_buy_rise'})">Start now</a><span class="ft-price">$249 a month. Cancel anytime.</span></div>
+      <div class="ft-main">
+        <div class="ft-grid">
+          <div class="ft-th"></div><div class="ft-th">What it is</div><div class="ft-th ft-th-out">What it does for you</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">01</span><span class="ft-name">Your starting point</span></div>
+          <div class="ft-what">Bodyweight, measurements, progress photos, training history and a movement screen. The baseline everything after it is measured against.</div>
+          <div class="ft-out">You know exactly where you are standing.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Your training, either way</span></div>
+          <div class="ft-what">I write it for your body, your schedule, your equipment and your history, rebuilt every four weeks. Or you keep the training you already have, at your gym with your coach, and I work underneath it, tracking what you do and what it is actually giving you. Your call, and you can change your mind later.</div>
+          <div class="ft-out">You keep the gym and the coach you already have.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Your nutrition</span></div>
+          <div class="ft-what">Calories and macros calculated on your bodyweight and your goal, built around food you will eat. You log yesterday's totals each morning, which takes about twenty seconds.</div>
+          <div class="ft-out">You eat for the result you asked for.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">The weekly check in</span></div>
+          <div class="ft-what">Bodyweight, progress photos, measurements, your training log and how the week actually went. Sterling reads every one and it changes what happens next.</div>
+          <div class="ft-out">Nothing drifts for more than seven days.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Recovery, logged daily</span></div>
+          <div class="ft-what">Four questions and a number every morning, with your weight and how hungry you are. Under a minute. Scored against your own baseline, so the direction is the thing and a single number means nothing on its own. Sterling reads the whole week with your check in.</div>
+          <div class="ft-out">A bad week shows up in the numbers before you would think to mention it.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">Mental fitness support</span></div>
+          <div class="ft-what">The Assessment finds which of the six capacities is costing you most in the gym. That one gets trained alongside the lifting.</div>
+          <div class="ft-out">The part of you that decides gets trained too.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">Centurio Membership</span></div>
+          <div class="ft-what">The full library, included for as long as you train.</div>
+          <div class="ft-out">The whole library, from the day you join.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">Sterling, every month</span></div>
+          <div class="ft-what">Thirty minutes on video, starting with the call that sets your first four weeks. Then every month after that: what moved, what did not, and what the next block is.</div>
+          <div class="ft-out">Somebody is actually looking at your month.</div>
+        </div>
+        <div class="ft-foot"><a class="ft-btn" href="https://buy.stripe.com/28EdRa9Da8b9cuU4Uw1kA08" onclick="gtag('event','cta_click',{location:'perf_buy_rise'})">Start now</a><span class="ft-price">$249 a month. Cancel anytime.</span></div>
+        </div>
     </div>
     <div class="feature-table ft-block" data-tier="pro">
-      <img class="ft-photo" src="/images/campaign/perf-pro.jpg" width="1122" height="1402" loading="lazy" decoding="async" alt="A man in black training clothes standing with his arms crossed in a studio">
+      <img class="ft-photo" src="/images/campaign/perf-pro.jpg" width="558" height="837" loading="lazy" decoding="async" alt="A man in black training clothes standing with his arms crossed in a studio">
       <h2 class="ft-head" id="plan-pro">Centurio Performance PRO</h2>
-      <div class="ft-grid">
-        <div class="ft-th"></div><div class="ft-th">What it is</div><div class="ft-th ft-th-out">What it does for you</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">01</span><span class="ft-name">Everything in RISE</span></div>
-        <div class="ft-what">All eight rows of RISE, unchanged.</div>
-        <div class="ft-out">The base is already running underneath.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Built backwards from the date</span></div>
-        <div class="ft-what">Everything lines up behind the day you have to arrive. The training peaks to the week, and your nutrition, your recovery and your capacity work fall in behind it, whoever is writing the programme.</div>
-        <div class="ft-out">You arrive ready on the day that matters.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Performance testing</span></div>
-        <div class="ft-what">Strength, output and conditioning benchmarks, retested every block. Numbers that mean something on the day.</div>
-        <div class="ft-out">You know you are better, because the numbers say so.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">Recovery, monitored daily</span></div>
-        <div class="ft-what">Four questions and a number every morning, tracked against your own baseline. Sleep, energy, freshness, and how heavy the day feels. A wearable feeds it if you have one. Nothing is needed if you do not.</div>
-        <div class="ft-out">The block changes before you break, not after.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Mental rehearsal</span></div>
-        <div class="ft-what">The visualisation work athletes use before they compete, trained on a schedule like everything else.</div>
-        <div class="ft-out">You have already been there before you get there.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">The full capacity progression</span></div>
-        <div class="ft-what">All six trained in sequence across the engagement, so nothing is carrying a weak link into the day.</div>
-        <div class="ft-out">Every one of the six is carrying its weight.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">Sterling, every week</span></div>
-        <div class="ft-what">Thirty minutes on video, every week. The capacity you are training and how the week actually went, in the same session, because they are the same conversation. Every fourth one reviews the block and aligns the next.</div>
-        <div class="ft-out">A week is the longest you are ever on your own.</div>
-        <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">The direct line</span></div>
-        <div class="ft-what">WhatsApp straight to me between sessions, answered the same day. Not an assistant coach, not a queue, not a ticket.</div>
-        <div class="ft-out">Never more than a message from an answer.</div>
-      </div>
-      <div class="ft-foot"><a class="ft-btn" href="https://buy.stripe.com/4gMeVeaHe6312Uk72E1kA09" onclick="gtag('event','cta_click',{location:'perf_buy_pro'})">Start now</a><span class="ft-price">$890 a month. Twelve week minimum, then monthly.</span></div>
+      <div class="ft-main">
+        <div class="ft-grid">
+          <div class="ft-th"></div><div class="ft-th">What it is</div><div class="ft-th ft-th-out">What it does for you</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">01</span><span class="ft-name">Everything in RISE</span></div>
+          <div class="ft-what">All eight rows of RISE, unchanged.</div>
+          <div class="ft-out">The base is already running underneath.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Built backwards from the date</span></div>
+          <div class="ft-what">Everything lines up behind the day you have to arrive. The training peaks to the week, and your nutrition, your recovery and your capacity work fall in behind it, whoever is writing the programme.</div>
+          <div class="ft-out">You arrive ready on the day that matters.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Performance testing</span></div>
+          <div class="ft-what">Strength, output and conditioning benchmarks, retested every block. Numbers that mean something on the day.</div>
+          <div class="ft-out">You know you are better, because the numbers say so.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">Recovery, monitored daily</span></div>
+          <div class="ft-what">Four questions and a number every morning, tracked against your own baseline. Sleep, energy, freshness, and how heavy the day feels. A wearable feeds it if you have one. Nothing is needed if you do not.</div>
+          <div class="ft-out">The block changes before you break, not after.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Mental rehearsal</span></div>
+          <div class="ft-what">The visualisation work athletes use before they compete, trained on a schedule like everything else.</div>
+          <div class="ft-out">You have already been there before you get there.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">The full capacity progression</span></div>
+          <div class="ft-what">All six trained in sequence across the engagement, so nothing is carrying a weak link into the day.</div>
+          <div class="ft-out">Every one of the six is carrying its weight.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">Sterling, every week</span></div>
+          <div class="ft-what">Thirty minutes on video, every week. The capacity you are training and how the week actually went, in the same session, because they are the same conversation. Every fourth one reviews the block and aligns the next.</div>
+          <div class="ft-out">A week is the longest you are ever on your own.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">The direct line</span></div>
+          <div class="ft-what">WhatsApp straight to me between sessions, answered the same day. Not an assistant coach, not a queue, not a ticket.</div>
+          <div class="ft-out">Never more than a message from an answer.</div>
+        </div>
+        <div class="ft-foot"><a class="ft-btn" href="https://buy.stripe.com/4gMeVeaHe6312Uk72E1kA09" onclick="gtag('event','cta_click',{location:'perf_buy_pro'})">Start now</a><span class="ft-price">$890 a month. Twelve week minimum, then monthly.</span></div>
+        </div>
       <p class="ft-note">PRO is capped at ten clients.</p>
     </div>
     <script>
