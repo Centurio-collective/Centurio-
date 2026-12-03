@@ -28,6 +28,8 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   gtag('config', 'G-PTXEWKVER9', { 'cookie_domain': '.centuriocollective.com' });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- PROMPT_117: the hero frame is the Largest Contentful Paint. -->
+<link rel="preload" as="image" href="/images/campaign/corporate-seven.jpg" fetchpriority="high">
 <title>Centurio for Business. Mental Fitness Training for Teams</title>
 <meta name="description" content="Mental Fitness and Physical Fitness training for your team across a full year, priced on the seats you enrol." />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
@@ -204,6 +206,50 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   /* Anchored near the top, not centred: at 520px a near square group frame loses about 40 percent of
      its height, and a centred crop cuts through the heads. */
   @media (min-width:760px){ .campaign-band img{ max-height:520px; object-fit:cover; object-position:center 8%; } }
+  /* PROMPT_117. The homepage hero (index.html, PROMPT_110), same classes and same rules: the
+     photograph full width at its own proportions, the shared header over it in ink, the copy on
+     the studio floor colour. One difference, forced by the frame: the seven people fill it edge to
+     edge, so there is no clean third to set the copy over. The copy sits beneath the photograph at
+     every width, which is how the homepage itself sets it on a phone. */
+  .home-top{ position:relative; background:#b8ada9; }
+  .home-top header.site-header{ position:absolute; top:0; left:0; right:0; border-bottom:0; color:#161a18; background:transparent; }
+  .home-top header.site-header .wordmark{ color:#161a18; }
+  .home-top header.site-header > .wrap{ max-width:none; padding:0 max(24px,4.2vw); }
+  .home-top header.site-header .business-btn,
+  .home-top header.site-header .member-login-btn{ color:#161a18; border-color:rgba(22,26,24,.34); background:transparent; }
+  .home-top header.site-header .business-btn:hover,
+  .home-top header.site-header .member-login-btn:hover{ color:#161a18; border-color:#161a18; background:rgba(22,26,24,.06); }
+  .home-top header.site-header :focus-visible{ outline-color:#161a18; }
+  section.hero-campaign{ position:relative; padding:0; border-top:0; background:#b8ada9; }
+  .hero-shot, .hero-shot img{ display:block; width:100%; height:auto; }
+  .hero-copy{ background:#b8ada9; color:#161a18; padding:26px 24px 46px; }
+  .hero-copy h1{ font-size:clamp(52px,14vw,80px); line-height:.9; letter-spacing:.012em; font-weight:400; color:#161a18; max-width:none; text-shadow:none; }
+  .hero-line{ margin-top:14px; font-size:clamp(17px,4.4vw,20px); line-height:1.4; color:#3b423e; }
+  .hero-btns{ display:flex; flex-wrap:wrap; gap:12px; margin-top:26px; }
+  .hero-btn{ display:inline-block; font-family:'Inter',sans-serif; font-size:14px; font-weight:600; letter-spacing:.04em; text-decoration:none; padding:15px 24px; border-radius:2px; white-space:nowrap; }
+  .hero-btn.primary{ background:#a8842f; color:#120f07; }
+  .hero-btn.primary:hover{ background:#96742a; }
+  .hero-btn.ghost{ border:1px solid rgba(22,26,24,.4); color:#161a18; }
+  .hero-btn.ghost:hover{ border-color:#161a18; }
+  .hero-copy :focus-visible{ outline-color:#161a18; }
+  /* This page's own: the eyebrow and the gold line, darkened to hold on the light ground (the site
+     gold measures 1.1:1 here; this one 4.2:1, past the 3:1 large text needs). */
+  .hero-copy .eyebrow{ color:#3b423e; margin-bottom:16px; }
+  .hero-copy h1 .gold{ display:block; color:#5c440f; }
+  .hero-line strong{ color:#161a18; font-weight:600; }
+  @media (min-width:760px){
+    .hero-copy{ padding:40px max(24px,4.2vw) 60px; }
+    .hero-copy-inner{ max-width:900px; }
+    .hero-copy h1{ font-size:clamp(50px,6.1vw,96px); }
+    .hero-line{ font-size:clamp(16px,1.5vw,21px); max-width:640px; }
+  }
+  /* A phone cannot hold the whole line up legibly, so the frame crops from the right (the left hand
+     figures are nearest the camera) to the first six, the edge falling clear of the seventh head.
+     The header sits above the photograph here so it covers no one. */
+  @media (max-width:759px){
+    .home-top header.site-header{ position:static; }
+    .hero-shot img{ aspect-ratio:6/5; object-fit:cover; object-position:61% top; }
+  }
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -234,6 +280,8 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 </head>
 <body>
 
+<!-- PROMPT_117: the homepage hero pattern. The shared header sits over the photograph; its markup is unchanged. -->
+<div class="home-top">
 <header class="site-header">
   <div class="wrap header-row">
     <a class="wordmark" href="/" aria-label="Centurio">
@@ -251,23 +299,24 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   </div>
 </header>
 
-<section class="hero" style="border-top:0;">
-  <div class="wrap hero-grid">
-    <div>
+<section class="hero-campaign" aria-label="Build the people who build the business.">
+  <picture class="hero-shot">
+    <img src="/images/campaign/corporate-seven.jpg" width="1672" height="941" fetchpriority="high" alt="Seven people in training clothes standing together in a studio">
+  </picture>
+  <div class="hero-copy">
+    <div class="hero-copy-inner">
       <div class="eyebrow">CENTURIO FOR BUSINESS</div>
       <h1 class="display">Build the people<span class="gold">who build the business.</span></h1>
-      <p class="hero-sub">A six capacity Mental Fitness training experience for modern teams who want to think clearly, respond intentionally and <strong>increase performance.</strong></p>
-      <div class="hero-cta-row">
-        <a class="btn-solid" href="#enquire">Request Program Details</a>
-        <a class="btn-secondary" href="#program">See the Program</a>
-        <a class="btn-secondary" href="/downloads/Centurio-for-Business.pdf" target="_blank" rel="noopener">Download the brochure</a>
+      <p class="hero-line">A six capacity Mental Fitness training experience for modern teams who want to think clearly, respond intentionally and <strong>increase performance.</strong></p>
+      <div class="hero-btns">
+        <a class="hero-btn primary" href="#enquire">Request Program Details</a>
+        <a class="hero-btn ghost" href="#program">See the Program</a>
+        <a class="hero-btn ghost" href="/downloads/Centurio-for-Business.pdf" target="_blank" rel="noopener">Download the brochure</a>
       </div>
-    </div>
-    <div class="hero-photo">
-      <img src="/images/campaign/corporate.jpg" width="1122" height="997" fetchpriority="high" alt="Five people in training clothes standing spread out in a studio">
     </div>
   </div>
 </section>
+</div>
 
 <!-- PROMPT_115: the page sells the retainer. Why first, then what it is. -->
 <section id="program">
