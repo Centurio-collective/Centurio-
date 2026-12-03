@@ -28,15 +28,15 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   gtag('config', 'G-PTXEWKVER9', { 'cookie_domain': '.centuriocollective.com' });
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Centurio Corporate. Mental Fitness Training for Teams</title>
-<meta name="description" content="A four hour, six capacity mental fitness training program for teams who want to think clearly, respond intentionally and increase performance." />
+<title>Centurio for Business. Mental Fitness Training for Teams</title>
+<meta name="description" content="Mental Fitness and Physical Fitness training for your team across a full year, priced on the seats you enrol." />
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta property="og:site_name" content="Centurio Collective">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Centurio Corporate. Build the people who build the business.">
-<meta property="og:description" content="A four hour, six capacity mental fitness training program for teams who want to think clearly, respond intentionally and increase performance.">
+<meta property="og:title" content="Centurio for Business. Build the people who build the business.">
+<meta property="og:description" content="Mental Fitness and Physical Fitness training for your team across a full year, priced on the seats you enrol.">
 <meta property="og:image" content="https://centuriocollective.com/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -99,6 +99,12 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   .cap-name{ font-size:24px; margin-top:6px; }
   .cap-desc{ margin-top:10px; font-size:14px; color:var(--muted); line-height:1.55; }
 
+  /* PROMPT_115: the three tiers sit on the capacity card grid above. */
+  .tier-price{ margin-top:16px; font-size:14px; color:var(--muted); line-height:1.5; }
+  .tier-price strong{ font-family:'League Gothic',sans-serif; font-weight:400; font-size:30px; line-height:1; color:var(--text); text-transform:uppercase; }
+  .tier-list{ margin-top:16px; padding-left:18px; }
+  .tier-list li{ font-size:14px; color:var(--muted); margin-top:7px; line-height:1.5; }
+  .hero-photo img{ object-position:center top; }
   /* Delivers: image + list */
   .delivers{ display:grid; grid-template-columns:1fr 1fr; gap:46px; align-items:center; }
   .delivers-photo{ border:1px solid var(--line); border-radius:2px; overflow:hidden; }
@@ -208,6 +214,13 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   header.site-header .wordmark svg{ display:block; height:30px; width:auto; }
   header.site-header .header-actions{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
   @media (max-width:480px){ header.site-header .wordmark svg{ height:26px; } }
+  /* PROMPT_115: the same two header buttons on every page, styled here so they match everywhere. */
+  header.site-header .business-btn,
+  header.site-header .member-login-btn{ display:inline-block; background:transparent; color:#d8b56a; border:1px solid #d8b56a; border-radius:2px; padding:8px 20px; font-family:'Inter',system-ui,sans-serif; font-size:12px; font-weight:600; line-height:1.4; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; white-space:nowrap; transition:all .15s ease; }
+  header.site-header .business-btn{ border-color:rgba(216,181,106,.45); }
+  header.site-header .business-btn:hover{ border-color:#d8b56a; background:rgba(216,181,106,.12); }
+  header.site-header .member-login-btn:hover{ background:#d8b56a; color:#17120b; }
+  @media (max-width:480px){ header.site-header .business-btn, header.site-header .member-login-btn{ padding:8px 12px; font-size:11px; letter-spacing:.06em; } }
   /* The strapline lives in the footer, as live text beside the copyright line. */
   .strapline{ font-size:11px; color:#9aa39c; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap; }
   .copy-line{ display:inline-flex; align-items:baseline; flex-wrap:wrap; column-gap:16px; row-gap:4px; }
@@ -232,8 +245,8 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       </svg>
     </a>
     <div class="header-actions">
-      <a href="/affiliates.html" class="affiliate-btn">Gym Partners</a>
-      <a href="https://members.centuriocollective.com" class="member-login-btn">Member Login</a>
+      <a class="business-btn" href="/corporate">Centurio for Business</a>
+      <a class="member-login-btn" href="https://members.centuriocollective.com">Member Login</a>
     </div>
   </div>
 </header>
@@ -241,95 +254,56 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 <section class="hero" style="border-top:0;">
   <div class="wrap hero-grid">
     <div>
-      <div class="eyebrow">CORPORATE PROGRAM</div>
+      <div class="eyebrow">CENTURIO FOR BUSINESS</div>
       <h1 class="display">Build the people<span class="gold">who build the business.</span></h1>
-      <p class="hero-sub">A six capacity mental fitness training experience for modern teams who want to think clearly, respond intentionally and <strong>increase performance.</strong></p>
+      <p class="hero-sub">A six capacity Mental Fitness training experience for modern teams who want to think clearly, respond intentionally and <strong>increase performance.</strong></p>
       <div class="hero-cta-row">
         <a class="btn-solid" href="#enquire">Request Program Details</a>
         <a class="btn-secondary" href="#program">See the Program</a>
+        <a class="btn-secondary" href="/downloads/Centurio-for-Business.pdf" target="_blank" rel="noopener">Download the brochure</a>
       </div>
     </div>
     <div class="hero-photo">
-      <picture>
-        <source type="image/webp" srcset="/assets/img/portrait.webp" />
-        <img src="/assets/img/portrait.jpg" width="697" height="850" alt="A woman looking out across a mountain range, composed and focused." />
-      </picture>
+      <img src="/images/campaign/corporate.jpg" width="1122" height="997" fetchpriority="high" alt="Five people in training clothes standing spread out in a studio">
     </div>
   </div>
 </section>
 
-<section style="padding:34px 0;">
-  <div class="wrap">
-    <div class="panel" style="display:flex; gap:24px; align-items:center; flex-wrap:wrap; padding:26px 28px;">
-      <div style="flex:1; min-width:280px;">
-        <div class="section-label" style="margin-bottom:8px;">OCTOBER 2026 ONLY</div>
-        <h3 class="display" style="font-size:22px;">Free Mental Fitness Snapshot for your team.</h3>
-        <p style="margin-top:8px;">Twelve questions per person, three minutes, one page back on where your team sits across the six capacities. No cost and no obligation. Closes 31 October.</p>
-      </div>
-      <a class="btn-solid" href="/october.html" style="flex-shrink:0;">See the October Offer</a>
-    </div>
-  </div>
-</section>
-
+<!-- PROMPT_115: the page sells the retainer. Why first, then what it is. -->
 <section id="program">
   <div class="wrap">
-    <div class="section-label">THE PROGRAM</div>
-    <h2 class="display">Four hours. Six capacities. One team.</h2>
-    <p class="lede">A face to face training experience built around the Centurio Mental Fitness Model. Your people train one principle from each of the six Core Capacities, practise it in the room, and leave with a framework they can use the same week.</p>
-
-    <div class="facts">
-      <div class="fact">
-        <div class="fact-value display">4 Hours</div>
-        <div class="fact-label">Face to face</div>
-      </div>
-      <div class="fact">
-        <div class="fact-value display">No Cap</div>
-        <div class="fact-label">Any team size</div>
-      </div>
-      <div class="fact">
-        <div class="fact-value display">6</div>
-        <div class="fact-label">Core Capacities</div>
-      </div>
-      <div class="fact">
-        <div class="fact-value display">36</div>
-        <div class="fact-label">Question baseline</div>
-      </div>
-      <div class="fact">
-        <div class="fact-value display">4 Weeks</div>
-        <div class="fact-label">Optional Follow Through</div>
-      </div>
-    </div>
-    <p class="facts-note">Teams of 1 to 20 train together as one group. Above 20, additional participants are priced per head, so the program grows with your team.</p>
-
-    <div class="steps">
-      <div class="step">
-        <div class="step-num">01</div>
-        <div class="step-title">Baseline</div>
-        <div class="step-desc">Every participant takes the full 36 question Centurio Mental Fitness Assessment before the day. Included as standard.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <div class="step-title">Train</div>
-        <div class="step-desc">One principle from each of the six Core Capacities, taught live and practised in the room.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <div class="step-title">Apply</div>
-        <div class="step-desc">Interactive throughout, with takeaways your people keep and use in their own work.</div>
-      </div>
-      <div class="step">
-        <div class="step-num">04</div>
-        <div class="step-title">Body and Mind</div>
-        <div class="step-desc">A bonus session on physical training and nutrition, linking a fit mind to how your people move and eat.</div>
-      </div>
-    </div>
+    <p class="lede">Centurio exists to make Mental Fitness as normal as Physical Fitness. We train the mind the way the fitness industry spent forty years learning to train the body, with a model, a measure and a progression. We do it because we believe we have a responsibility to become all that we are capable of becoming, and a business is where most adults spend the hours that decide whether they get there.</p>
   </div>
 </section>
 
-<!-- PROMPT_111: campaign group band, between two sections. -->
-<div class="campaign-band"><div class="wrap">
-  <img src="/images/campaign/corporate.jpg" width="1122" height="997" loading="lazy" decoding="async" alt="Five people in training clothes standing spread out in a studio">
-</div></div>
+<section>
+  <div class="wrap">
+    <h2 class="display">Outsource the function.</h2>
+    <p class="lede">A full time people and performance hire lands between one hundred and seventy thousand and two hundred and ten thousand dollars a year once superannuation and on costs are counted. Centurio takes the function on instead. You outsource wellbeing and performance the way you already outsource the things that need a specialist, and your people get a program that trains the mind and the body together across a full year.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="display">Two mornings. One room. Everybody.</h2>
+    <p class="lede">Twice a year your team comes offsite to our hotel partner for a morning of three hours, the whole team together. There is no cap on the number and no splitting a business into groups, because running the same morning twice for one company serves nobody. The first falls in the February and March window and the second in September and October.</p>
+    <p class="lede">Each morning trains three of the six Core Capacities in detail and soft trains the other three. The second morning reverses it, so by the end of the year every person has trained all six in depth and met all six twice.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="display">The year, start to finish.</h2>
+    <p class="lede">Everyone takes the thirty six question Centurio Mental Fitness Assessment in January and enrols on the Centurio platform the same week. They train through the year, and in December they retake the Assessment. The movement between those two Scores is what you report.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2 class="display">Their body trains too.</h2>
+    <p class="lede">Every seat you enrol carries a Centurio Performance RISE membership. Their training program is rebuilt every four weeks, their nutrition comes with numbers to track, they log a morning check on recovery, and the capacity they scored lowest is the one trained first. The mind and the body move together, which is the only way either of them holds.</p>
+  </div>
+</section>
 
 <section>
   <div class="wrap">
@@ -378,10 +352,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 
     <div class="delivers" style="margin-top:40px;">
       <div class="delivers-photo">
-        <picture>
-          <source type="image/webp" srcset="/assets/img/training.webp" />
-          <img src="/assets/img/training.jpg" width="696" height="560" loading="lazy" decoding="async" alt="Sterling presenting a Centurio training session to a seated team." />
-        </picture>
+        <img src="/images/campaign/about.jpg" width="1122" height="1048" loading="lazy" decoding="async" alt="A woman and a man in black training clothes walking in profile across a studio, the woman glancing back">
       </div>
       <div>
         <div class="outcome">
@@ -426,17 +397,52 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 
 <section>
   <div class="wrap">
-    <div class="panel">
-      <div class="section-label" style="margin-bottom:12px;">OPTIONAL ADD ON</div>
-      <h3 class="display">The Four Week Follow Through.</h3>
-      <p>One day of training changes what people know. Four weeks of practice changes what they do. The Follow Through extends the program across your whole group for the month after the session.</p>
-      <ul>
-        <li>A weekly briefing, delivered to every participant</li>
-        <li>Weekly check in questions tied to what the group trained</li>
-        <li>A retake of the 36 question assessment at the end of week four, so the change is measured</li>
-      </ul>
-      <p style="margin-top:18px;">Applied across everyone who attended, so the whole team moves together.</p>
+    <h2 class="display">What you see, and what you never see.</h2>
+    <p class="lede">A person&rsquo;s Score belongs to that person. Reporting reaches the business as an aggregate by capacity across the whole team, and from twenty one seats up, broken down by team as well. No individual result reaches an employer unless that person gives their consent.</p>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="wrap">
+    <h2 class="display">Priced on the seats you enrol.</h2>
+    <p class="lede">You decide how many of your people go in. Thirty out of a hundred, or all of them. The minimum is $3,500 a month, which covers the engagement, both mornings and your first twenty seats. The room and the catering sit inside that number. Every seat after twenty is priced lower than the one before, so the cost of each person falls the more of your team you bring.</p>
+    <p class="lede">Seats belong to the business. Somebody leaves, their replacement takes the seat, so you are never paying for a person who has gone.</p>
+
+    <div class="cap-grid">
+      <div class="cap tier" style="--cap-color:var(--accent)">
+        <div class="cap-name display">Foundation</div>
+        <p class="cap-desc">Up to 20 seats</p>
+        <p class="tier-price"><strong>$3,500</strong> a month, all twenty seats included</p>
+        <ul class="tier-list">
+          <li>Two mornings offsite at our hotel partner, room and catering included</li>
+          <li>A RISE seat for every person you enrol</li>
+          <li>Mental Fitness Assessment and physical testing at both ends of the year</li>
+          <li>Quarterly reporting</li>
+        </ul>
+      </div>
+      <div class="cap tier" style="--cap-color:var(--accent)">
+        <div class="cap-name display">Directed</div>
+        <p class="cap-desc">21 to 50 seats</p>
+        <p class="tier-price"><strong>On request</strong>, the minimum plus seats</p>
+        <ul class="tier-list">
+          <li>Everything in Foundation</li>
+          <li>A half yearly session with the leadership group</li>
+          <li>Reporting broken down by team as well as across the business</li>
+          <li>Direct line to your Performance Director between mornings</li>
+        </ul>
+      </div>
+      <div class="cap tier" style="--cap-color:var(--accent)">
+        <div class="cap-name display">Embedded</div>
+        <p class="cap-desc">51 seats and above</p>
+        <p class="tier-price"><strong>On request</strong>, the minimum plus seats</p>
+        <ul class="tier-list">
+          <li>Everything in Directed</li>
+          <li>A quarterly review with your leadership rather than half yearly</li>
+          <li>Reporting built to whatever your board already reads</li>
+        </ul>
+      </div>
     </div>
+    <p class="facts-note">Twelve month term. Prices exclude GST. Nothing is billed on top. Room hire and catering for both mornings are carried inside the monthly fee.</p>
   </div>
 </section>
 
@@ -444,7 +450,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   <div class="wrap">
     <div class="section-label">TRACK RECORD</div>
     <h2 class="display">Delivered to teams already.</h2>
-    <p class="lede">Through 2025 this program ran for teams across law, finance, media and property in Hong Kong and Singapore. Those clients are under confidentiality agreements, so they are not named here. Sterling returns for follow up sessions in December 2026.</p>
+    <p class="lede">Through 2025 the program ran for teams in law, finance, media and property across Hong Kong and Singapore. Those clients are under confidentiality agreements so they are not named here. They reported more trust inside their teams, more effective leadership, measurable gains against their own internal numbers, and people who were happier, healthier and more optimistic. Sterling returns to both cities for follow up sessions.</p>
 
     <div class="track" style="margin-top:34px;">
       <div class="section-label" style="margin-bottom:0;">WHAT THOSE TEAMS REPORTED</div>
@@ -487,6 +493,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     <div class="section-label">NEXT STEP</div>
     <h2 class="display">Contact us.</h2>
     <p class="lede">Tell us about your team and we will come back with program details, available dates and pricing.</p>
+    <div class="hero-cta-row"><a class="btn-secondary" href="/downloads/Centurio-for-Business.pdf" target="_blank" rel="noopener">Download the brochure</a></div>
 
     <form id="corporate-form" class="form-grid" name="corporate-enquiry" method="POST" netlify data-netlify="true" netlify-honeypot="bot-field">
       <input type="hidden" name="form-name" value="corporate-enquiry" />
@@ -587,7 +594,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     &middot;
     <a href="/about.html" style="color:var(--muted); text-decoration:underline;">About</a>
     &middot;
-    <a href="/corporate.html" style="color:var(--muted); text-decoration:underline;">Corporate</a>
+    <a href="/corporate.html" style="color:var(--muted); text-decoration:underline;">Centurio for Business</a>
     &middot;
     <a href="/performance" style="color:var(--muted); text-decoration:underline;">Performance</a>
     &middot;

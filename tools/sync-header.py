@@ -4,12 +4,13 @@
 The site is static HTML with no build step, so the shared header lives in
 partials/ and this script writes it into every page that carries it:
 
-  partials/header.html   the markup; {{WORDMARK}} and {{ACTIONS}} are filled in
+  partials/header.html   the markup, header buttons included; {{WORDMARK}} is filled in
   partials/header.css    the styles, written between the centurio-header markers
   assets/brand/centurio-wordmark-currentcolor.svg   inlined as the wordmark
 
-Each page keeps its own header actions (the buttons on the right). Everything
-else in the header is identical. The script also adds the strapline beside the
+The header is identical on every page, buttons included (PROMPT_115: Centurio
+for Business and Member Login). A page that still carries {{ACTIONS}} in the
+partial would get its own buttons back; the partial no longer has it. The script also adds the strapline beside the
 copyright line in the footer, and strips the header rules each page used to
 write for itself. It is safe to run any number of times.
 
@@ -20,7 +21,7 @@ import os, re, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGES = ['index', 'join', '1on1', 'score', 'guide', 'about', 'nutrition', 'corporate', 'progressive-capacity', 'performance',
-         'partners', 'trainers', 'affiliates', 'terms', 'privacy']
+         'partners', 'trainers', 'affiliates', 'terms', 'privacy', 'downloads']
 CSS_START = '/* centurio-header:start */'
 CSS_END = '/* centurio-header:end */'
 STRAPLINE = '<span class="strapline">Evidence based mental fitness training</span>'

@@ -291,6 +291,13 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   header.site-header .wordmark svg{ display:block; height:30px; width:auto; }
   header.site-header .header-actions{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
   @media (max-width:480px){ header.site-header .wordmark svg{ height:26px; } }
+  /* PROMPT_115: the same two header buttons on every page, styled here so they match everywhere. */
+  header.site-header .business-btn,
+  header.site-header .member-login-btn{ display:inline-block; background:transparent; color:#d8b56a; border:1px solid #d8b56a; border-radius:2px; padding:8px 20px; font-family:'Inter',system-ui,sans-serif; font-size:12px; font-weight:600; line-height:1.4; letter-spacing:.08em; text-transform:uppercase; text-decoration:none; white-space:nowrap; transition:all .15s ease; }
+  header.site-header .business-btn{ border-color:rgba(216,181,106,.45); }
+  header.site-header .business-btn:hover{ border-color:#d8b56a; background:rgba(216,181,106,.12); }
+  header.site-header .member-login-btn:hover{ background:#d8b56a; color:#17120b; }
+  @media (max-width:480px){ header.site-header .business-btn, header.site-header .member-login-btn{ padding:8px 12px; font-size:11px; letter-spacing:.06em; } }
   /* The strapline lives in the footer, as live text beside the copyright line. */
   .strapline{ font-size:11px; color:#9aa39c; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap; }
   .copy-line{ display:inline-flex; align-items:baseline; flex-wrap:wrap; column-gap:16px; row-gap:4px; }
@@ -328,7 +335,8 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       </svg>
     </a>
     <div class="header-actions">
-      <a href="https://members.centuriocollective.com" class="member-login-btn">Member Login</a>
+      <a class="business-btn" href="/corporate">Centurio for Business</a>
+      <a class="member-login-btn" href="https://members.centuriocollective.com">Member Login</a>
     </div>
   </div>
 </header>
@@ -615,7 +623,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     <span>Mental Fitness for life.</span>
   </div>
   <div class="sf-wrap sf-extra"><a href="/affiliates">For Gyms</a> &nbsp;|&nbsp; <a href="mailto:hello@centuriocollective.com">hello@centuriocollective.com</a></div>
-  <div class="sf-wrap sf-links"><a href="/score">Score</a> &middot; <a href="/guide">Guide</a> &middot; <a href="/about.html">About</a> &middot; <a href="/corporate.html">Corporate</a> &middot; <a href="/performance">Performance</a> &middot; <a href="/affiliates.html">Gym Partners</a> &middot; <a href="/terms.html">Terms of Service</a> &middot; <a href="/privacy.html">Privacy Policy</a></div>
+  <div class="sf-wrap sf-links"><a href="/score">Score</a> &middot; <a href="/guide">Guide</a> &middot; <a href="/about.html">About</a> &middot; <a href="/corporate.html">Centurio for Business</a> &middot; <a href="/performance">Performance</a> &middot; <a href="/affiliates.html">Gym Partners</a> &middot; <a href="/terms.html">Terms of Service</a> &middot; <a href="/privacy.html">Privacy Policy</a></div>
   <div class="ip-line">Progressive Capacity Theory<sup>&trade;</sup>, the Centurio Mental Fitness Score<sup>&trade;</sup> and the six Core Capacities are original methodologies of Centurio Collective.</div>
 </footer>
 
