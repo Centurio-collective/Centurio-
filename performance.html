@@ -217,6 +217,12 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   .ft-btn{ display:inline-block; background:#0d0f0e; color:var(--bone); font-size:13px; font-weight:600; letter-spacing:.16em; text-transform:uppercase; text-decoration:none; padding:17px 36px; border-radius:0; }
   .ft-btn:hover{ background:#24282b; }
   .ft-price{ font-size:13px; color:#6a6f6b; }
+  /* PROMPT_121 (Performance nutrition row). Each nutrition beat on its own line, and the standing
+     scope notice as fine print. nutrition.html carries the same .scope-note treatment: 12px, line
+     height 1.6, a hairline above, muted text (#6a6f6b is 4.54:1 on bone). */
+  .ft-what .ft-line{ display:block; }
+  .ft-what .ft-line + .ft-line{ margin-top:6px; }
+  .scope-note{ display:block; margin-top:14px; padding-top:10px; border-top:1px solid #d8d3c6; font-size:12px; line-height:1.6; color:#6a6f6b; }
   @media (max-width:760px){
     .feature-table h2.ft-head{ font-size:44px; }
     .ft-grid{ grid-template-columns:minmax(0,1fr); }
@@ -418,8 +424,8 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
           <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Your training, either way</span></div>
           <div class="ft-what">I write it for your body, your schedule, your equipment and your history, rebuilt every four weeks. Or you keep the training you already have, at your gym with your coach, and I work underneath it, tracking what you do and what it is actually giving you. Your call, and you can change your mind later.</div>
           <div class="ft-out">You keep the gym and the coach you already have.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Your nutrition</span></div>
-          <div class="ft-what">Calories and macros calculated on your bodyweight and your goal, built around food you will eat. You log yesterday's totals each morning, which takes about twenty seconds.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Nutrition</span></div>
+          <div class="ft-what"><span class="ft-line">Your numbers, set from your body, your training and your goal.</span><span class="ft-line">Three meal templates, so you can build a compliant meal from whatever is in the kitchen.</span><span class="ft-line">A plate framework for the meals you don't control.</span><span class="ft-line">Read and adjusted in the weekly check in.</span><span class="scope-note">General information only. This does not replace advice from an Accredited Practising Dietitian. If you have a diagnosed condition, see one.</span></div>
           <div class="ft-out">You eat for the result you asked for.</div>
           <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">The weekly check in</span></div>
           <div class="ft-what">Bodyweight, progress photos, measurements, your training log and how the week actually went. Sterling reads every one and it changes what happens next.</div>
@@ -452,22 +458,25 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
           <div class="ft-prod"><span class="ft-num" aria-hidden="true">02</span><span class="ft-name">Built backwards from the date</span></div>
           <div class="ft-what">Everything lines up behind the day you have to arrive. The training peaks to the week, and your nutrition, your recovery and your capacity work fall in behind it, whoever is writing the programme.</div>
           <div class="ft-out">You arrive ready on the day that matters.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Performance testing</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">03</span><span class="ft-name">Nutrition</span></div>
+          <div class="ft-what"><span class="ft-line">Your numbers, set from your body, your training and your goal.</span><span class="ft-line">Three meal templates, so you can build a compliant meal from whatever is in the kitchen.</span><span class="ft-line">A plate framework for the meals you don't control.</span><span class="ft-line">Targets periodised backwards from your date, block by block.</span><span class="ft-line">Read and adjusted in the weekly check in.</span><span class="scope-note">General information only. This does not replace advice from an Accredited Practising Dietitian. If you have a diagnosed condition, see one.</span></div>
+          <div class="ft-out">You eat for the result you asked for.</div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">Performance testing</span></div>
           <div class="ft-what">Strength, output and conditioning benchmarks, retested every block. Numbers that mean something on the day.</div>
           <div class="ft-out">You know you are better, because the numbers say so.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">04</span><span class="ft-name">Recovery, monitored daily</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Recovery, monitored daily</span></div>
           <div class="ft-what">Four questions and a number every morning, tracked against your own baseline. Sleep, energy, freshness, and how heavy the day feels. A wearable feeds it if you have one. Nothing is needed if you do not.</div>
           <div class="ft-out">The block changes before you break, not after.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">05</span><span class="ft-name">Mental rehearsal</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">Mental rehearsal</span></div>
           <div class="ft-what">The visualisation work athletes use before they compete, trained on a schedule like everything else.</div>
           <div class="ft-out">You have already been there before you get there.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">06</span><span class="ft-name">The full capacity progression</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">The full capacity progression</span></div>
           <div class="ft-what">All six trained in sequence across the engagement, so nothing is carrying a weak link into the day.</div>
           <div class="ft-out">Every one of the six is carrying its weight.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">07</span><span class="ft-name">Sterling, every week</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">Sterling, every week</span></div>
           <div class="ft-what">Thirty minutes on video, every week. The capacity you are training and how the week actually went, in the same session, because they are the same conversation. Every fourth one reviews the block and aligns the next.</div>
           <div class="ft-out">A week is the longest you are ever on your own.</div>
-          <div class="ft-prod"><span class="ft-num" aria-hidden="true">08</span><span class="ft-name">The direct line</span></div>
+          <div class="ft-prod"><span class="ft-num" aria-hidden="true">09</span><span class="ft-name">The direct line</span></div>
           <div class="ft-what">WhatsApp straight to me between sessions, answered the same day. Not an assistant coach, not a queue, not a ticket.</div>
           <div class="ft-out">Never more than a message from an answer.</div>
         </div>
