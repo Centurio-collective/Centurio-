@@ -49,9 +49,45 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
      session box, no checkout, no guarantee (awaiting legal), no Coaching tier,
      no testimonials. Copy is final; do not edit it here. -->
 <style>
+/* centurio-palette:start */
+/* ==========================================================================
+   CANONICAL CENTURIO CAPACITY PALETTE
+   Approved by Sterling, PROMPT_126, December 2026.
+
+   This block is identical, character for character, at the top of the
+   member portal's app/globals.css and in the marketing site's
+   partials/capacity-palette.css (written into each page by
+   tools/sync-palette.py). The two sites sit on different domains and
+   cannot share a file. If one changes, change the other the same day.
+
+   --c-<capacity>          The brand value. Light grounds and print.
+   --c-<capacity>-on-dark  Dots, bar fills and glows on dark grounds.
+                           Never text, on any ground.
+
+   Contrast ratios are measured against the dark card ground #141715.
+   Marks need 3:1 (WCAG 1.4.11). Align and Regulate already clear it,
+   so their on dark value is the brand value.
+
+   Capacity   Light     Ratio    On dark   Ratio
+   Lead       #3a3a3a   1.59:1   #737373   3.81:1
+   Align      #c9a97e   8.13:1   #c9a97e   8.13:1
+   Regulate   #9aa0a3   6.82:1   #9aa0a3   6.82:1
+   Connect    #8c3b34   2.40:1   #b0554c   3.65:1
+   Grow       #3d5c3a   2.40:1   #5a8055   4.00:1
+   Perform    #54533f   2.31:1   #8a8862   4.97:1
+
+   Separation on dark: the closest pair is Lead and Regulate at a CIE76
+   distance of 17.3, then Grow and Perform at 17.9.
+   ========================================================================== */
+:root{
+  --c-lead:#3a3a3a; --c-align:#c9a97e; --c-regulate:#9aa0a3;
+  --c-connect:#8c3b34; --c-grow:#3d5c3a; --c-perform:#54533f;
+  --c-lead-on-dark:#737373; --c-align-on-dark:#c9a97e; --c-regulate-on-dark:#9aa0a3;
+  --c-connect-on-dark:#b0554c; --c-grow-on-dark:#5a8055; --c-perform-on-dark:#8a8862;
+}
+/* centurio-palette:end */
   :root{
     --bg:#0d0f0e; --panel:#191e1b; --text:#f4f1e8; --accent:#d8b56a; --muted:#9aa39c; --line:#2c312d;
-    --c-lead:#8a8a8a; --c-align:#c9a97e; --c-regulate:#9aa0a3; --c-connect:#b0554c; --c-grow:#5a8055; --c-perform:#8a8862;
   }
   *{box-sizing:border-box; margin:0; padding:0;}
   html{scroll-behavior:smooth;}
@@ -99,7 +135,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   .cap-chip{flex:none; width:40px; height:40px; border-radius:7px; background:var(--chip); display:flex; align-items:center; justify-content:center;}
   .cap-chip img{width:30px; height:auto; display:block;}
   .cap-cell h3{font-size:19px; font-weight:700; line-height:1.2;}
-  .cap-tag{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--cap-color); margin-top:3px;}
+  .cap-tag{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:3px;}
   .cap-cell p{color:var(--muted); margin-top:14px; font-size:15.5px;}
 
   /* Block 4 and the split layout */
@@ -284,42 +320,42 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       <h2 class="display">Train what everything else runs on</h2>
     </div>
     <div class="cap-grid">
-      <div class="cap-cell" style="--cap-color:var(--c-lead); --chip:rgba(138,138,138,.16);">
+      <div class="cap-cell" style="--cap-color:var(--c-lead-on-dark); --chip:rgba(115,115,115,.16);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/lead.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Lead</h3><div class="cap-tag">Trust Yourself</div></div>
         </div>
         <p>Become someone you trust. The promises you make at night start surviving the morning, and self trust rebuilds every time one of them holds.</p>
       </div>
-      <div class="cap-cell" style="--cap-color:var(--c-align); --chip:rgba(201,169,126,.16);">
+      <div class="cap-cell" style="--cap-color:var(--c-align-on-dark); --chip:rgba(201,169,126,.16);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/align.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Align</h3><div class="cap-tag">Know Your Direction</div></div>
         </div>
         <p>Get clear on where you are going and why. Your days start matching what you believe, and the friction you have been carrying for years drops away.</p>
       </div>
-      <div class="cap-cell" style="--cap-color:var(--c-regulate); --chip:rgba(154,160,163,.16);">
+      <div class="cap-cell" style="--cap-color:var(--c-regulate-on-dark); --chip:rgba(154,160,163,.16);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/regulate.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Regulate</h3><div class="cap-tag">Master Your State</div></div>
         </div>
         <p>Master your state. You walk away with something to do when the ground moves, run often enough that you reach for it without thinking about it.</p>
       </div>
-      <div class="cap-cell" style="--cap-color:var(--c-connect); --chip:rgba(176,85,76,.18);">
+      <div class="cap-cell" style="--cap-color:var(--c-connect-on-dark); --chip:rgba(176,85,76,.18);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/connect.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Connect</h3><div class="cap-tag">Elevate Others</div></div>
         </div>
         <p>Elevate the people around you. You learn how to make someone feel genuinely seen and heard while staying curious enough to keep learning from them.</p>
       </div>
-      <div class="cap-cell" style="--cap-color:var(--c-grow); --chip:rgba(90,128,85,.20);">
+      <div class="cap-cell" style="--cap-color:var(--c-grow-on-dark); --chip:rgba(90,128,85,.20);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/grow.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Grow</h3><div class="cap-tag">Remain Teachable</div></div>
         </div>
         <p>Stay teachable at the level you have already reached. The ceiling on most careers arrives the day a person stops being able to hear anything new.</p>
       </div>
-      <div class="cap-cell" style="--cap-color:var(--c-perform); --chip:rgba(138,136,98,.20);">
+      <div class="cap-cell" style="--cap-color:var(--c-perform-on-dark); --chip:rgba(138,136,98,.20);">
         <div class="cap-head">
           <div class="cap-chip"><img src="/assets/img/marks/perform.svg" width="30" height="18" alt="" loading="lazy"></div>
           <div><h3>Perform</h3><div class="cap-tag">Turn Intention Into Action</div></div>

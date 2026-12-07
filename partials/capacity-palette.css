@@ -1,0 +1,37 @@
+/* centurio-palette:start */
+/* ==========================================================================
+   CANONICAL CENTURIO CAPACITY PALETTE
+   Approved by Sterling, PROMPT_126, December 2026.
+
+   This block is identical, character for character, at the top of the
+   member portal's app/globals.css and in the marketing site's
+   partials/capacity-palette.css (written into each page by
+   tools/sync-palette.py). The two sites sit on different domains and
+   cannot share a file. If one changes, change the other the same day.
+
+   --c-<capacity>          The brand value. Light grounds and print.
+   --c-<capacity>-on-dark  Dots, bar fills and glows on dark grounds.
+                           Never text, on any ground.
+
+   Contrast ratios are measured against the dark card ground #141715.
+   Marks need 3:1 (WCAG 1.4.11). Align and Regulate already clear it,
+   so their on dark value is the brand value.
+
+   Capacity   Light     Ratio    On dark   Ratio
+   Lead       #3a3a3a   1.59:1   #737373   3.81:1
+   Align      #c9a97e   8.13:1   #c9a97e   8.13:1
+   Regulate   #9aa0a3   6.82:1   #9aa0a3   6.82:1
+   Connect    #8c3b34   2.40:1   #b0554c   3.65:1
+   Grow       #3d5c3a   2.40:1   #5a8055   4.00:1
+   Perform    #54533f   2.31:1   #8a8862   4.97:1
+
+   Separation on dark: the closest pair is Lead and Regulate at a CIE76
+   distance of 17.3, then Grow and Perform at 17.9.
+   ========================================================================== */
+:root{
+  --c-lead:#3a3a3a; --c-align:#c9a97e; --c-regulate:#9aa0a3;
+  --c-connect:#8c3b34; --c-grow:#3d5c3a; --c-perform:#54533f;
+  --c-lead-on-dark:#737373; --c-align-on-dark:#c9a97e; --c-regulate-on-dark:#9aa0a3;
+  --c-connect-on-dark:#b0554c; --c-grow-on-dark:#5a8055; --c-perform-on-dark:#8a8862;
+}
+/* centurio-palette:end */

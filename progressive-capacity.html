@@ -55,12 +55,47 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
+/* centurio-palette:start */
+/* ==========================================================================
+   CANONICAL CENTURIO CAPACITY PALETTE
+   Approved by Sterling, PROMPT_126, December 2026.
+
+   This block is identical, character for character, at the top of the
+   member portal's app/globals.css and in the marketing site's
+   partials/capacity-palette.css (written into each page by
+   tools/sync-palette.py). The two sites sit on different domains and
+   cannot share a file. If one changes, change the other the same day.
+
+   --c-<capacity>          The brand value. Light grounds and print.
+   --c-<capacity>-on-dark  Dots, bar fills and glows on dark grounds.
+                           Never text, on any ground.
+
+   Contrast ratios are measured against the dark card ground #141715.
+   Marks need 3:1 (WCAG 1.4.11). Align and Regulate already clear it,
+   so their on dark value is the brand value.
+
+   Capacity   Light     Ratio    On dark   Ratio
+   Lead       #3a3a3a   1.59:1   #737373   3.81:1
+   Align      #c9a97e   8.13:1   #c9a97e   8.13:1
+   Regulate   #9aa0a3   6.82:1   #9aa0a3   6.82:1
+   Connect    #8c3b34   2.40:1   #b0554c   3.65:1
+   Grow       #3d5c3a   2.40:1   #5a8055   4.00:1
+   Perform    #54533f   2.31:1   #8a8862   4.97:1
+
+   Separation on dark: the closest pair is Lead and Regulate at a CIE76
+   distance of 17.3, then Grow and Perform at 17.9.
+   ========================================================================== */
+:root{
+  --c-lead:#3a3a3a; --c-align:#c9a97e; --c-regulate:#9aa0a3;
+  --c-connect:#8c3b34; --c-grow:#3d5c3a; --c-perform:#54533f;
+  --c-lead-on-dark:#737373; --c-align-on-dark:#c9a97e; --c-regulate-on-dark:#9aa0a3;
+  --c-connect-on-dark:#b0554c; --c-grow-on-dark:#5a8055; --c-perform-on-dark:#8a8862;
+}
+/* centurio-palette:end */
   :root{
     --bg:#0d0f0e; --line:#2c312d; --text:#f4f1e8;
     --muted:#9aa39c; --accent:#d8b56a;
     --panel:#191e1b; --bone:#f4f1e8;
-    --c-lead:#8a8a8a; --c-align:#c9a97e; --c-regulate:#9aa0a3;
-    --c-connect:#b0554c; --c-grow:#5a8055; --c-perform:#8a8862;
   }
   *{box-sizing:border-box; margin:0; padding:0}
   html{scroll-behavior:smooth}
@@ -181,7 +216,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   .cap-chip{ flex:none; width:40px; height:40px; border-radius:7px; background:var(--chip); display:flex; align-items:center; justify-content:center; }
   .cap-chip img{ width:30px; height:auto; display:block; }
   .cap-name{ font-size:20px; font-weight:600; }
-  .cap-tag{ font-size:11px; letter-spacing:.1em; margin-top:2px; text-transform:uppercase; color:var(--cap-color); }
+  .cap-tag{ font-size:11px; letter-spacing:.1em; margin-top:2px; text-transform:uppercase; color:var(--muted); }
   .cap-desc{ margin-top:12px; font-size:14px; color:var(--muted); line-height:1.55; }
 
   /* 5. How long until it sticks: the range on a 0 to 260 day axis. */
@@ -364,27 +399,27 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   <div class="wrap">
     <h2>Six capacities. <span class="tone-accent">One of them is holding the rest down.</span></h2>
     <div class="cap-grid">
-      <div class="cap" style="--cap-color:var(--c-lead); --chip:rgba(138,138,138,.16)">
+      <div class="cap" style="--cap-color:var(--c-lead-on-dark); --chip:rgba(115,115,115,.16)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/lead.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Lead</div><div class="cap-tag">Trust Yourself</div></div></div>
         <p class="cap-desc">The ability to consistently lead yourself through integrity, discipline and responsibility.</p>
       </div>
-      <div class="cap" style="--cap-color:var(--c-align); --chip:rgba(201,169,126,.16)">
+      <div class="cap" style="--cap-color:var(--c-align-on-dark); --chip:rgba(201,169,126,.16)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/align.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Align</div><div class="cap-tag">Know Your Direction</div></div></div>
         <p class="cap-desc">Align your actions with your values and purpose.</p>
       </div>
-      <div class="cap" style="--cap-color:var(--c-regulate); --chip:rgba(154,160,163,.16)">
+      <div class="cap" style="--cap-color:var(--c-regulate-on-dark); --chip:rgba(154,160,163,.16)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/regulate.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Regulate</div><div class="cap-tag">Master Your State</div></div></div>
         <p class="cap-desc">Manage your thoughts, emotions and states. Make the response fit the moment in front of you.</p>
       </div>
-      <div class="cap" style="--cap-color:var(--c-connect); --chip:rgba(176,85,76,.18)">
+      <div class="cap" style="--cap-color:var(--c-connect-on-dark); --chip:rgba(176,85,76,.18)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/connect.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Connect</div><div class="cap-tag">Elevate Others</div></div></div>
         <p class="cap-desc">Build trust through genuine relationships. Listen deeply, communicate honestly and contribute generously.</p>
       </div>
-      <div class="cap" style="--cap-color:var(--c-grow); --chip:rgba(90,128,85,.20)">
+      <div class="cap" style="--cap-color:var(--c-grow-on-dark); --chip:rgba(90,128,85,.20)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/grow.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Grow</div><div class="cap-tag">Remain Teachable</div></div></div>
         <p class="cap-desc">Commit to lifelong learning and continual improvement. Stay curious, adaptable and open to change.</p>
       </div>
-      <div class="cap" style="--cap-color:var(--c-perform); --chip:rgba(138,136,98,.20)">
+      <div class="cap" style="--cap-color:var(--c-perform-on-dark); --chip:rgba(138,136,98,.20)">
         <div class="cap-head"><div class="cap-chip"><img src="/assets/img/marks/perform.svg" width="30" height="18" alt="" loading="lazy"></div><div><div class="cap-name display">Perform</div><div class="cap-tag">Turn Intention Into Action</div></div></div>
         <p class="cap-desc">Execute consistently when it matters most. Turn intention into disciplined action.</p>
       </div>

@@ -42,3 +42,18 @@
   [headers.values]
     Content-Type = "application/pdf"
     Content-Disposition = "inline; filename=\"The Six Capacities, Centurio.pdf\"; filename*=UTF-8''The%20Six%20Capacities%2C%20Centurio.pdf"
+
+# PROMPT_126: the 36 question Assessment is for members and team only and lives in the portal at
+# members.centuriocollective.com/assessment. A leaked link to the old public page lands on the
+# free Check, which says so. robots.txt keeps its Disallow line as a courtesy, never as a gate.
+[[redirects]]
+  from = "/assessment-36.html"
+  to = "/score?from=assessment"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/assessment-36"
+  to = "/score?from=assessment"
+  status = 301
+  force = true
