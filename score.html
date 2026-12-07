@@ -49,6 +49,9 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
     --c-lead:#8a8a8a; --c-align:#c9a97e; --c-regulate:#9aa0a3;
     --c-connect:#b0554c; --c-grow:#5a8055; --c-perform:#8a8862;
     --surface-1:#141715; --surface-2:#1a1e1b;
+    /* PROMPT_125: Lead's charcoal lifted only as far as it still reads as Lead. Dots, fills and
+       glows only, never text. Shared value with assessment-36.html. */
+    --c-lead-on-dark:#737373;
   }
   *{box-sizing:border-box; margin:0; padding:0}
   body{ background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; min-height:100vh; }
@@ -350,7 +353,7 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
       <h1 class="display">What's your Mental Fitness Score?</h1>
       <p>12 questions, about 3 minutes. A real baseline across all six Core Capacities: Lead, Align, Regulate, Connect, Grow and Perform, plus a personalised breakdown of where to focus first.</p>
       <div class="cap-strip">
-        <span class="cap-dot" style="--cap:var(--c-lead)">Lead</span>
+        <span class="cap-dot" style="--cap:var(--c-lead-on-dark)">Lead</span>
         <span class="cap-dot" style="--cap:var(--c-align)">Align</span>
         <span class="cap-dot" style="--cap:var(--c-regulate)">Regulate</span>
         <span class="cap-dot" style="--cap:var(--c-connect)">Connect</span>
@@ -655,7 +658,7 @@ function attributionValues() {
 }
 
 const CAPACITIES = [
-  { key: 'lead', name: 'Lead', tag: 'Trust Yourself', color: 'var(--c-lead)' },
+  { key: 'lead', name: 'Lead', tag: 'Trust Yourself', color: 'var(--c-lead-on-dark)' },
   { key: 'align', name: 'Align', tag: 'Know Your Direction', color: 'var(--c-align)' },
   { key: 'regulate', name: 'Regulate', tag: 'Master Your State', color: 'var(--c-regulate)' },
   { key: 'connect', name: 'Connect', tag: 'Elevate Others', color: 'var(--c-connect)' },
