@@ -1,74 +1,75 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-AU">
 <head>
-<meta charset="UTF-8" />
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '2299379764149940');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-PTXEWKVER9"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-PTXEWKVER9', { 'cookie_domain': '.centuriocollective.com' });
-</script>
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Privacy Policy | Centurio</title>
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:site_name" content="Centurio Collective">
-<meta property="og:type" content="website">
-<meta property="og:image" content="https://centuriocollective.com/og-image.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
+<meta name="description" content="What Centurio collects about you, why, who can see it, and what you can do about it.">
+<link rel="canonical" href="https://centuriocollective.com/privacy.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Inter:wght@400;500;600&display=swap">
 <style>
-  :root{ --bg:#0d0f0e; --line:#2c312d; --text:#f4f1e8; --muted:#9aa39c; --accent:#d8b56a; }
-  *{box-sizing:border-box; margin:0; padding:0}
-  body{ background:var(--bg); color:var(--text); font-family:'Inter',system-ui,sans-serif; line-height:1.7; -webkit-font-smoothing:antialiased; }
-  .display{ font-family:'League Gothic',sans-serif; font-weight:400; text-transform:uppercase; letter-spacing:.01em; }
-  a{ color:var(--accent); }
-  :focus-visible{ outline:2px solid var(--accent); outline-offset:3px; }
-  .wrap{ max-width:760px; margin:0 auto; padding:0 24px; }
+:root{
+  --paper:#f4f1e8;
+  --card:#fffdf8;
+  --ink:#141715;
+  --rule:#ddd6c6;
+  --dim:#6b6f69;
+  --gold:#d8b56a;
+  --display:'League Gothic','Oswald','Arial Narrow',system-ui,sans-serif;
+  --body:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--body);font-size:17px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+}
+.wrap{
+  max-width:760px;margin:0 auto;
+  padding-left:max(20px,env(safe-area-inset-left,0px));
+  padding-right:max(20px,env(safe-area-inset-right,0px));
+}
+h1,h2{font-family:var(--display);font-weight:400;text-transform:uppercase;letter-spacing:.02em;margin:0}
 
-  .member-login-btn{display:inline-block;border:1px solid var(--accent);color:var(--accent);background:transparent;border-radius:2px;padding:8px 20px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;font-size:12px;text-decoration:none;white-space:nowrap;transition:all .15s ease;}
-  .header-actions{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
-  .affiliate-btn{display:inline-block;background:transparent;color:var(--accent);border:1px solid rgba(216,181,106,.45);border-radius:2px;padding:8px 20px;text-transform:uppercase;letter-spacing:.08em;font-weight:600;font-size:12px;text-decoration:none;white-space:nowrap;transition:all .15s ease;}
-  .affiliate-btn:hover{border-color:var(--accent);background:rgba(216,181,106,.12);}
-  .member-login-btn:hover{background:var(--accent);color:#17120b;}
+/* head block */
+.head{padding-block:56px 30px;border-bottom:1px solid var(--rule)}
+h1{font-size:clamp(44px,11vw,76px);line-height:.9;margin-bottom:18px}
+.updated{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--dim)}
+.lede{font-size:19px;line-height:1.55;margin-top:22px;max-width:60ch}
 
-  main{ padding:56px 0 90px; }
-  .eyebrow{ font-size:11px; letter-spacing:.14em; color:var(--muted); margin-bottom:14px; }
-  h1{ font-size:clamp(30px,5vw,44px); font-weight:700; line-height:1.08; }
-  .updated{ margin-top:14px; font-size:13px; color:var(--muted); }
-  .intro{ margin-top:24px; font-size:15px; color:var(--muted); }
-  h2{ margin-top:44px; margin-bottom:14px; font-size:20px; font-weight:700; }
-  h3{ margin-top:24px; margin-bottom:8px; font-size:15px; font-weight:600; color:var(--accent); text-transform:uppercase; letter-spacing:.04em; }
-  p{ margin-bottom:14px; font-size:14.5px; color:#d6d3c8; }
-  ul{ margin: 0 0 14px 20px; }
-  li{ margin-bottom:8px; font-size:14.5px; color:#d6d3c8; }
-  strong{ color:var(--text); }
-  .callout{ border:1px solid var(--line); border-left:3px solid var(--accent); border-radius:2px; padding:16px 18px; margin:20px 0; background:rgba(216,181,106,.04); font-size:13.5px; color:var(--muted); }
-  footer{ border-top:1px solid var(--line); padding:28px 0; text-align:center; font-size:12px; color:var(--muted); }
+/* body */
+main{padding-block:14px 60px}
+section{padding-block:34px;border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+h2{font-size:28px;line-height:1.02;margin-bottom:16px}
+p{margin:0 0 1.05em}
+p:last-child{margin-bottom:0}
+strong{font-weight:600}
+a{color:var(--ink);text-underline-offset:3px}
+ul{margin:0 0 1.05em;padding-left:1.1em}
+li{margin-bottom:.45em}
+
+/* table */
+.tablewrap{overflow-x:auto;margin:0 0 1.05em;border:1px solid var(--rule);background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim);font-weight:500;background:#f0ece0}
+tr:last-child td{border-bottom:0}
+td:last-child{white-space:nowrap}
+
+/* callout */
+.note{background:var(--card);border-left:2px solid var(--gold);padding:18px 20px;margin:0 0 1.05em}
+
+@media (max-width:520px){
+  body{font-size:16px}
+  .head{padding-block:40px 24px}
+  section{padding-block:28px}
+}
+header.site-header,footer.site-footer{background:#0d0f0e}
   /* centurio-header:start */
   /* One header, every page (PROMPT_79). Written into each page by tools/sync-header.py
      from partials/header.css. Edit the partial and run the script; do not edit it here. */
@@ -128,85 +129,123 @@ src="https://www.facebook.com/tr?id=2299379764149940&ev=PageView&noscript=1"
   </div>
 </header>
 
-<main class="wrap">
-  <div class="eyebrow">LEGAL</div>
-  <h1 class="display">Privacy Policy</h1>
-  <p class="updated">Last updated: 6 August 2026</p>
-  <p class="intro">Centurio Collective ("Centurio," "we," "us," or "our") respects your privacy. This policy explains what personal information we collect, why we collect it, how we use it, and the choices and rights you have. It applies to centuriocollective.com and every page, tool, and service linked to it, including the Mental Fitness Check and Assessment, our membership, and Centurio 1:1 coaching.</p>
-
-  <div class="callout">
-    We are a small, early-stage Australian business. We have written this policy to the standard a much larger company would be held to. We think that is the right way to handle your information.
+<div class="head">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated 10 December 2026</p>
+    <p class="lede">What Centurio collects about you, why, who can see it, and what you can do about it. This covers health information, including readings a wearable sends us, which Australian law treats as sensitive and which we only ever collect with your consent.</p>
   </div>
+</div>
 
-  <h2>1. What We Collect</h2>
-  <h3>Information you give us directly</h3>
-  <ul>
-    <li><strong>Contact details</strong>: name and email address, when you join our waitlist, complete the Mental Fitness Check or Assessment, or purchase a membership or coaching session.</li>
-    <li><strong>Assessment responses</strong>: your answers to the Mental Fitness Check and Assessment questions, and the resulting scores. These are self-reported responses about your own thoughts, habits, and behaviours, and we treat them as sensitive information regardless of how Australian law currently classifies them.</li>
-    <li><strong>Payment information</strong>: when you purchase a membership or 1:1 coaching, payment is processed entirely by Stripe. We do not see, collect, or store your full card details. We receive confirmation of payment and basic transaction information (amount, date, product purchased) from Stripe.</li>
-    <li><strong>Booking information</strong>: when you book a Discovery Session or Single Session through Calendly, we receive your name, email, and the time you selected.</li>
-    <li><strong>Coaching session content</strong>: if you purchase Centurio 1:1, insights from our conversations may inform future Centurio training content. This is always anonymised and generalised, and never attributed to you or identifiably drawn from your specific situation, without your separate explicit permission.</li>
-  </ul>
+<main class="wrap">
 
-  <h3>Information collected automatically</h3>
-  <ul>
-    <li><strong>Website usage data</strong>: pages visited, time on site, referring source, and general device/browser information, collected via Google Analytics.</li>
-  </ul>
+<section id="covers">
+<h2>What this covers</h2>
+<p>Centurio is a Mental Fitness company. This policy applies to everything we run: the website at centuriocollective.com, the member portal at members.centuriocollective.com, the Mental Fitness Check and the Mental Fitness Assessment, Centurio Performance, Centurio Private, the Practitioner certification and our corporate programmes.</p>
+<p>It applies to you whether you are a member, a coaching client, a Practitioner, somebody who took the free Check, or an employee at a company running a Centurio programme.</p>
+<p>We follow the Australian Privacy Principles in the Privacy Act 1988 (Cth). The legal entity behind Centurio is Centurio Collective {{ACN}}.</p>
+</section>
 
-  <h2>2. How We Use Your Information</h2>
-  <ul>
-    <li>To provide the service you have signed up for: waitlist updates, your assessment results, your membership access, or your coaching sessions.</li>
-    <li>To send you the Mental Fitness Score PDF report you request.</li>
-    <li>To communicate with you about your account, bookings, or purchases.</li>
-    <li>With your consent, to send you updates about Centurio, including Tuesday Training launch updates and related content.</li>
-    <li>To understand, in aggregate, how people use our site and tools, so we can improve them.</li>
-    <li>To meet our legal and accounting obligations.</li>
-  </ul>
-  <p>We do not sell your personal information to anyone, for any reason.</p>
+<section id="collect">
+<h2>What we collect</h2>
+<p>Some of this is health information, which Australian law treats as sensitive and which we only collect with your consent.</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th scope="col">What</th><th scope="col">Examples</th><th scope="col">Health information</th></tr></thead>
+<tbody>
+<tr><td>Account</td><td>Name, email address, password, stored hashed and never in readable form</td><td>No</td></tr>
+<tr><td>Payment</td><td>Subscription status and billing history. Card numbers go straight to Stripe and Centurio never sees or stores them</td><td>No</td></tr>
+<tr><td>Mental Fitness Score</td><td>Your answers to the Check and the Assessment, and the six capacity numbers they produce</td><td>Yes</td></tr>
+<tr><td>Morning check</td><td>Sleep, energy, freshness, calm, hunger, bodyweight, resting heart rate, and whether you drank alcohol</td><td>Yes</td></tr>
+<tr><td>Nutrition</td><td>Meals you log, your targets, your water</td><td>Yes</td></tr>
+<tr><td>Training</td><td>Your written answers in the Work phase, the plans you commit to, your Metcon answers and your Reps</td><td>Yes</td></tr>
+<tr><td>Coaching</td><td>Notes your coach writes, messages between you and your coach, measurements and strength numbers</td><td>Yes</td></tr>
+<tr><td>Wearable</td><td>Covered in the next section</td><td>Yes</td></tr>
+<tr><td>Marketing</td><td>Whether you consented to email, and whether you have unsubscribed</td><td>No</td></tr>
+<tr><td>Technical</td><td>Sign in records and the basic logs needed to keep the service running and secure</td><td>No</td></tr>
+</tbody>
+</table>
+</div>
+<p>We do not collect government identifiers and we do not ask for them.</p>
+</section>
 
-  <h2>3. Who We Share Information With</h2>
-  <p>We use a small number of trusted service providers to run Centurio. Each only receives the information it needs to do its job:</p>
-  <ul>
-    <li><strong>Stripe</strong>: payment processing. Stripe's own privacy policy governs how they handle your payment details.</li>
-    <li><strong>Calendly</strong>: appointment scheduling for 1:1 coaching sessions.</li>
-    <li><strong>Netlify</strong>: website hosting and form submission handling.</li>
-    <li><strong>Google (Calendar, Drive)</strong>: internal scheduling and content management. Your information is not shared into these tools unless you've made a booking.</li>
-  </ul>
-  <p>We do not share your information with any other third party for their own marketing purposes.</p>
+<section id="wearable">
+<h2>WHOOP and wearable data</h2>
+<p>Connecting a wearable is optional. Nothing in Centurio requires one, and nothing about your training or your Score changes if you never connect.</p>
+<p>If you do connect WHOOP, this is exactly what happens.</p>
+<p><strong>What we store.</strong> Two things. An access token, encrypted before it is saved, which lets us ask WHOOP for your readings. And a consent record of each time you connected, changed your sharing choice, or disconnected. Consent records cannot be edited.</p>
+<p><strong>What we do not store.</strong> Your readings. When a screen needs them we fetch the last 28 days from WHOOP, work out what to show you, and keep nothing. Close the screen and those readings are gone from our systems.</p>
+<p><strong>What we read.</strong> Recovery information including heart rate variability and resting heart rate, sleep duration and performance, and daily strain. We do not ask WHOOP for your name, your email, your height, your weight or your maximum heart rate.</p>
+<p><strong>What it never touches.</strong> Your Mental Fitness Score. A wearable reading cannot move it. Your readings are also walled off from every AI feature in Centurio, including Ask Centurio, the Daily Mentor and the nutrition parser. That wall is enforced by an automated test that fails our build if any AI code can reach wearable data.</p>
+<p><strong>What we will not do for you.</strong> Fill in your morning check. If WHOOP read your resting heart rate this morning, we show you the number underneath the box and leave the box empty until you answer it yourself.</p>
+<p><strong>Sharing with your coach.</strong> Off unless you turn it on. Leave it off and only you see your wearable data, and nothing from it reaches any coach report. Turn it on and your coach may see two kinds of observation: a note when your heart rate variability has sat below your own usual for four mornings while your own morning scores have held steady, and a note when your strain was high on a day your schedule called a rest day. Neither one changes your targets.</p>
+<p><strong>Disconnecting.</strong> Any time, from your Account page. We ask WHOOP to revoke our access and we delete the token. Nothing of your wearable data remains with us, because we never held any.</p>
+</section>
 
-  <h2>4. International Data Transfers</h2>
-  <p>Centurio is based in Australia, but our service providers (including Stripe, Google, and Netlify) may store or process data outside Australia, including in the United States. Where this occurs, we rely on our providers' own compliance with applicable data protection standards, including standard contractual protections where relevant.</p>
+<section id="use">
+<h2>How we use it</h2>
+<p>We use what you give us to run your membership and your account, to show you your Mental Fitness Score and how it moves, to give you your training, your targets and your daily numbers, to let your coach do their job where you have one, to take payment through Stripe, to send you the email you asked for and stop the moment you unsubscribe, and to keep the service working, secure and lawful.</p>
+<div class="note">
+<p>We do not sell your information. We do not share it with advertisers. We do not use it to train AI models, ours or anybody else's.</p>
+</div>
+</section>
 
-  <h2>5. How Long We Keep Your Information</h2>
-  <p>We keep your information for as long as you have an active relationship with Centurio (waitlist member, subscriber, or coaching client), and for a reasonable period afterward to meet legal, accounting, and dispute-resolution obligations. If you ask us to delete your data and we have no legal obligation to retain it, we will do so within 30 days.</p>
+<section id="who">
+<h2>Who can see it</h2>
+<p><strong>You.</strong> Everything you have given us.</p>
+<p><strong>Your coach.</strong> If you are a coaching client, your coach sees your records: your Score, your logs, your answers, their own notes, and your wearable observations where you have turned sharing on. A coach sees their own clients and nobody else's.</p>
+<p><strong>Centurio head office.</strong> Our head office can see client records across every coach. We need that to run the business, support our Practitioners, handle a complaint and meet our duty of care. Your coach knows this, and now so do you.</p>
+<p><strong>Your employer, where your company runs a Centurio programme.</strong> Aggregate participation only. An employer never sees any individual's Mental Fitness Score, answers or logs, and never learns how any one person answered anything.</p>
+<p><strong>Our service providers.</strong> The companies that run the plumbing: hosting, the database, payments, email, and WHOOP where you have connected it. They may only handle your information to provide that service to us.</p>
+<p><strong>Anyone the law requires.</strong> We will disclose information where a law, a court or a regulator requires it of us.</p>
+</section>
 
-  <h2>6. Your Rights</h2>
-  <p>You can ask us, at any time, to:</p>
-  <ul>
-    <li><strong>Access</strong> the personal information we hold about you.</li>
-    <li><strong>Correct</strong> any information that's inaccurate or out of date.</li>
-    <li><strong>Delete</strong> your information, subject to our legal and accounting retention obligations.</li>
-    <li><strong>Unsubscribe</strong> from marketing communications at any time, via the link in any email or by contacting us directly.</li>
-  </ul>
-  <p>We'll respond to any request within 30 days. To make a request, contact us using the details at the bottom of this page.</p>
+<section id="where">
+<h2>Where it is held</h2>
+<p>Centurio runs on services hosted in the United States. Our database, our hosting, our payment processing and WHOOP are all United States based, so your information, health information included, is disclosed to and held in the United States.</p>
+<p>By using Centurio, and by connecting a wearable, you consent to that disclosure.</p>
+</section>
 
-  <h2>7. Cookies and Analytics</h2>
-  <p>Our website may use cookies and similar technologies to understand how visitors use the site and to improve it over time. You can control cookies through your browser settings. Disabling cookies may affect how parts of the site function.</p>
-  <p>We use Google Analytics to understand how visitors use this site, for example which pages are viewed and how people move through the Mental Fitness Check. Google Analytics uses cookies and similar technologies to collect this information, and we use it in aggregate to improve the site over time. We do not use Google Analytics to identify you personally, and we never send it your name, your email address, or your Mental Fitness Score itself. You can opt out at any time using your browser settings, or by installing a browser extension that blocks Google Analytics.</p>
+<section id="retention">
+<h2>How long we keep it</h2>
+<p>While you are a member we keep what you have given us, so your Score, your history and your training still mean something over time. A Score only carries weight as a trend, which is why the record has to run.</p>
+<p>When you close your account we delete your personal information within 90 days, apart from anything we are legally required to hold longer, such as financial records.</p>
+<p>When you disconnect a wearable the token is deleted straight away. There are no readings to delete, because we never stored any.</p>
+<p>Consent records are kept. A record of what you agreed to and when protects you as much as it protects us, and it is never edited.</p>
+</section>
 
-  <h2>8. Children's Privacy</h2>
-  <p>Centurio's services are intended for adults. We do not knowingly collect personal information from anyone under 18. If we become aware that we've collected information from someone under 18 without appropriate consent, we will delete it.</p>
+<section id="choices">
+<h2>Your choices</h2>
+<p><strong>Connecting a wearable is optional</strong>, and you can disconnect whenever you want.</p>
+<p><strong>Sharing wearable data with your coach is a separate choice</strong>, off by default, and you can change it any time on your Account page.</p>
+<p><strong>Marketing email is opt in</strong>, and every email we send carries an unsubscribe link that works.</p>
+<p><strong>You can withdraw consent</strong> to anything that runs on consent. For some of it that will mean we can no longer give you part of the service, and we will tell you plainly which part before you decide.</p>
+</section>
 
-  <h2>9. Data Security</h2>
-  <p>We take reasonable technical and organisational steps to protect your information, including relying on established, reputable providers (Stripe, Google, Netlify) for the storage and processing of sensitive data rather than building our own infrastructure for it. No method of transmission or storage is completely secure, and we cannot guarantee absolute security.</p>
+<section id="access">
+<h2>Access, correction and complaints</h2>
+<p>You can ask for a copy of everything we hold about you, and you can ask us to correct anything that is wrong. Write to <a href="mailto:privacy@centuriocollective.com">privacy@centuriocollective.com</a> and we will answer within 30 days.</p>
+<p>If you think we have mishandled your information, tell us first. Write to the same address with the word Privacy in the subject line. We acknowledge within one business day and give you a written answer within 30 days.</p>
+<p>If our answer does not satisfy you, you can take it to the Office of the Australian Information Commissioner at <a href="https://www.oaic.gov.au" rel="noopener">oaic.gov.au</a> or on 1300 363 992.</p>
+</section>
 
-  <h2>10. Changes to This Policy</h2>
-  <p>We may update this policy from time to time, including as Australian privacy law continues to evolve through 2026 and beyond. We'll update the date at the top of this page when we do. Continued use of our services after a change means you accept the updated policy.</p>
+<section id="children">
+<h2>Children and young people</h2>
+<p>You must be 18 or over to hold a Centurio membership.</p>
+<p>Members under 18 cannot connect a wearable. Device data raises questions about guardian consent that we want to answer properly before we open it to anyone under 18.</p>
+</section>
 
-  <h2>11. Contact Us</h2>
-  <p>If you have any questions about this policy, or want to exercise any of the rights above, contact us at:</p>
-  <p><strong>Email:</strong> <a href="mailto:privacy@centuriocollective.com">privacy@centuriocollective.com</a></p>
-  <p>If you're not satisfied with our response, you can lodge a complaint with the Office of the Australian Information Commissioner (OAIC) at oaic.gov.au.</p>
+<section id="changes">
+<h2>Changes to this policy</h2>
+<p>We post any change on this page and update the date at the top. Where a change materially affects how we handle your health information, we will tell you by email before it takes effect, and where the law requires it we will ask for your consent again.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Centurio Collective {{ACN}}<br>50 Cavill Avenue<br>Surfers Paradise QLD 4217</p>
+<p><a href="mailto:privacy@centuriocollective.com">privacy@centuriocollective.com</a></p>
+</section>
+
 </main>
 
 <footer class="site-footer">
