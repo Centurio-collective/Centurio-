@@ -1118,7 +1118,7 @@ function renderTrainingDoor(){
           (t.principle ? '<p>' + escapeHtml(t.principle) + '</p>' : '') +
           '<p>Here is the training for it. Five minutes.</p>' +
           '<button class="btn" id="watchTrainingBtn" type="button">Watch it now</button>' +
-          '<p>That training is free to watch. Everything after it, the weekly check in, Ask Centurio, the number you watch move, is inside the membership. $19 a month.</p>';
+          '<p>That training is free to watch. Everything after it, Foundations, Ask Centurio, the number you watch move, is inside the membership. $19 a month.</p>';
       door.hidden = false;
       gtag('event', 'training_door_view', { fallback: fallback });
       document.getElementById('watchTrainingBtn').addEventListener('click', function(){
@@ -1379,7 +1379,7 @@ function downloadPDF(){
   y += 7;
   setFace('helv', 8.5); ink(MUTED);
   const nextLines = doc.splitTextToSize(
-    'A short training for each capacity, a check in every week, and one live room a month. Your score today is a baseline. It moves the way anyone’s does: one week, one principle, one small commitment at a time. Take the Check again in six months and watch the number.',
+    'Foundations, six weeks at a time, one principle from each capacity. Your Score today is a baseline. It moves the way anyone’s does: one week, one principle, one small commitment at a time. Take the Check again in six months and watch the number.',
     contentW);
   doc.text(nextLines, margin, y);
 
@@ -1402,8 +1402,8 @@ function downloadPDF(){
   setFace('helv', 8.5); ink(MUTED);
   doc.text(
     partner && partner.code
-      ? 'Tuesday Training starts 10 November. Your ' + partner.name + ' discount applies at checkout.'
-      : 'Tuesday Training starts 10 November. Live, every week.',
+      ? 'Your ' + partner.name + ' discount applies at checkout.'
+      : 'Membership is $19 a month, or $190 a year.',
     pageW / 2, bandY + 32, { align: 'center' });
 
   // Clickable, and carrying the code, so a referred reader never has to type
